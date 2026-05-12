@@ -1,7 +1,5 @@
 🩺 MediBot AI – Medical Chatbot using Generative AI
 
-📌 Project Overview
-
 MediBot AI is a simple AI-powered medical chatbot built using Generative AI technologies. The chatbot allows users to ask medical-related questions and receive AI-generated responses based on uploaded medical documents and language models.
 
 The project uses:
